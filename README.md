@@ -44,13 +44,11 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Arthur-Bicalho&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8AADF4&icon_color=A6DA95&text_color=CAD3F5" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Arthur-Bicalho&theme=tokyonight&hide_border=true&background=0D1117&stroke=8AADF4&ring=A6DA95&fire=F5A97F&currStreakLabel=CAD3F5" alt="GitHub Streak" />
+<img height="165" src="https://streak-stats.demolab.com/?user=Arthur-Bicalho&theme=tokyonight&hide_border=true&background=0D1117&stroke=8AADF4&ring=A6DA95&fire=F5A97F&currStreakLabel=CAD3F5" alt="GitHub Streak" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthur-Bicalho&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8AADF4&text_color=CAD3F5" alt="Top Languages" />
 
 </div>
-
-<br>
 
 ## ⏱️ WakaTime
 
